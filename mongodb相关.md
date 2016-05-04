@@ -1,0 +1,8 @@
+- 启动mongodb服务
+  - `mongod --dbpath data\db`
+- mongodb shell操作
+ - 使用`mongo`命令进入mongodb shell
+ - 切换数据库操作 `use dbname`
+ - 查看数据表列表 `show collections`
+ - 查询表里数据 `db.collection.find({})`
+ - 清空表里数据 `db.collection.remove({})`
