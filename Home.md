@@ -1,1 +1,1 @@
-Welcome to the movie-collection wiki!
+学习慕课网-node建站攻略所建的代码仓库，ε=( o｀ω′)ノ
