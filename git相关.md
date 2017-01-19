@@ -3,4 +3,4 @@
 * 推送某个标签到远端
 `git push origin <tag_name>`
 * 推送所有标签到远端
-git push --tags
+`git push --tags`
